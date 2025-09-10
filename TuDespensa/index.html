@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Inicio · TuDespensa</title>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <img src="assets/img/logo.svg" alt="TuDespensa logo"/>
+      <span class="brand-name">TuDespensa</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="registro.html">Registro</a></li>
+        <li><a href="admin/index.html" class="badge">Admin</a></li>
+        <li><a href="vendedor.html" class="badge">Vendedor</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding:16px 0 28px">
+<section class="hero">
+  <div>
+    <h1 style="margin:.2rem 0 0">TuDespensa</h1>
+    <p class="notice">Tu supermercado online con frutas, verduras y abarrotes frescos a buen precio.</p>
+    <div style="display:flex;gap:10px;margin-top:10px">
+      <a class="btn" href="productos.html">Explorar productos</a>
+      <a class="btn outline" href="contacto.html">Necesitas ayuda</a>
+    </div>
+  </div>
+  <img src="assets/img/banner_supermercado.svg" alt="Banner TuDespensa"/>
+</section>
+<section style="margin-top:10px">
+  <h2>Novedades</h2>
+  <div id="home-products" class="grid"></div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div>
+        <img src="assets/img/logo.svg" alt="logo" style="height:34px"/><br/>
+        <small>© 2025 TuDespensa — Tu supermercado cercano.</small>
+      </div>
+      <div><strong>Secciones</strong><br/>
+        <a href="productos.html">Catálogo</a><br/>
+        <a href="nosotros.html">Nosotros</a><br/>
+        <a href="contacto.html">Ayuda</a>
+      </div>
+      <div><strong>Cuenta</strong><br/>
+        <a href="login.html">Ingresar</a><br/>
+        <a href="registro.html">Crear cuenta</a>
+      </div>
+      <div><strong>Legal</strong><br/>
+        <a href="#">Términos</a><br/><a href="#">Privacidad</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/validations.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

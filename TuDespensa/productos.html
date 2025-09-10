@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Productos · FarmaSalud</title>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <img src="assets/img/logo.svg" alt="FarmaSalud logo"/>
+      <span class="brand-name">TuDespensa</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="registro.html">Registro</a></li>
+        <li><a href="admin/index.html" class="badge">Admin</a></li>
+        <li><a href="vendedor.html" class="badge">Vendedor</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding:16px 0 28px">
+<h1>Productos</h1>
+<div class="grid" id="product-list"></div>
+<p class="notice">El carrito se guarda en <code>localStorage</code> para que no pierdas tus selecciones.</p>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div>
+        <img src="assets/img/logo.svg" alt="logo" style="height:34px"/><br/>
+        <small>© 2025 FarmaSalud — Tu farmacia cercana.</small>
+      </div>
+      <div><strong>Secciones</strong><br/>
+        <a href="productos.html">Catálogo</a><br/>
+        <a href="nosotros.html">Nosotros</a><br/>
+        <a href="contacto.html">Ayuda</a>
+      </div>
+      <div><strong>Cuenta</strong><br/>
+        <a href="login.html">Ingresar</a><br/>
+        <a href="registro.html">Crear cuenta</a>
+      </div>
+      <div><strong>Legal</strong><br/>
+        <a href="#">Términos</a><br/><a href="#">Privacidad</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/validations.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/main.js"></script>
+
+    <aside id='cart' class='cart'>
+      <h4>🛒 Carrito</h4>
+      <div id='cart-items'></div>
+      <div class='cart-total'><span>Total</span><span id='cart-total'>$0</span></div>
+      <div style="display:flex;gap:8px;margin-top:8px">
+        <button class="btn small" onclick="Cart.clear()">Vaciar</button>
+        <button class="btn small outline" onclick="window.location.href='vendedor.html'">Pagar</button>
+      </div>
+    </aside>
+    
+</body>
+</html>

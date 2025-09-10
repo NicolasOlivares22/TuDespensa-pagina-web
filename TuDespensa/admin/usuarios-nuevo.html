@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Admin · Nuevo usuario · FarmaSalud</title>
+<link rel="stylesheet" href="../assets/css/styles.css"/>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <img src="../assets/img/logo.svg" alt="FarmaSalud logo"/>
+      <span class="brand-name">FarmaSalud</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../productos.html">Productos</a></li>
+        <li><a href="../nosotros.html">Nosotros</a></li><
+        <li><a href="../contacto.html">Contacto</a></li>
+        <li><a href="../login.html">Login</a></li>
+        <li><a href="../registro.html">Registro</a></li>
+        <li><a href="../admin/index.html" class="badge">Admin</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding:16px 0 28px">
+<h1>Nuevo usuario</h1>
+<form id="form-admin-usuario" class="form" novalidate>
+  <label>RUN*</label><input class="input" name="run" maxlength="9" required>
+  <div class="error" data-error-for="run"></div>
+  <label>Nombre*</label><input class="input" name="nombres" maxlength="50" required>
+  <div class="error" data-error-for="nombres"></div>
+  <label>Apellidos*</label><input class="input" name="apellidos" maxlength="100" required>
+  <div class="error" data-error-for="apellidos"></div>
+  <label>Correo*</label><input class="input" name="correo" maxlength="100" required>
+  <div class="error" data-error-for="correo"></div>
+  <label>Tipo de Usuario*</label>
+  <select class="input" name="tipo" required><option value="">Seleccione…</option><option>Cliente</option><option>Vendedor</option><option>Administrador</option></select>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <div><label>Región*</label><select class="input" name="region" required></select><div class="error" data-error-for="region"></div></div>
+    <div><label>Comuna*</label><select class="input" name="comuna" required></select><div class="error" data-error-for="comuna"></div></div>
+  </div>
+  <label>Dirección*</label><input class="input" name="direccion" maxlength="300" required>
+  <div class="error" data-error-for="direccion"></div>
+  <button class="btn">Guardar</button>
+  <div id="admin-user-msg" class="success"></div>
+</form>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div>
+        <img src="../assets/img/logo.svg" alt="logo" style="height:34px"/><br/>
+        <small>© 2025 FarmaSalud — Tu farmacia cercana.</small>
+      </div>
+      <div><strong>Secciones</strong><br/>
+        <a href="../productos.html">Catálogo</a><br/>
+        <a href="../nosotros.html">Nosotros</a><br/>
+        <a href="../contacto.html">Ayuda</a>
+      </div>
+      <div><strong>Cuenta</strong><br/>
+        <a href="../login.html">Ingresar</a><br/>
+        <a href="../registro.html">Crear cuenta</a>
+      </div>
+      <div><strong>Legal</strong><br/>
+        <a href="../#">Términos</a><br/><a href="../#">Privacidad</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/products.js"></script>
+<script src="../assets/js/validations.js"></script>
+<script src="../assets/js/cart.js"></script>
+<script src="../assets/js/main.js"></script>
+
+</body>
+</html>

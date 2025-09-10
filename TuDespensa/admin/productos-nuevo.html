@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Admin · Nuevo producto · TuDespensa</title>
+<link rel="stylesheet" href="../assets/css/styles.css"/>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <img src="../assets/img/logo.svg" alt="TuDespensa logo"/>
+      <span class="brand-name">TuDespensa</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../productos.html">Productos</a></li>
+        <li><a href="../nosotros.html">Nosotros</a></li>
+        <li><a href="../contacto.html">Contacto</a></li>
+        <li><a href="../login.html">Login</a></li>
+        <li><a href="../registro.html">Registro</a></li>
+        <li><a href="../admin/index.html" class="badge">Admin</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding:16px 0 28px">
+<h1>Nuevo producto</h1>
+<form id="form-admin-producto" class="form" novalidate>
+  <label>Código*</label><input class="input" name="codigo" minlength="3" required>
+  <div class="error" data-error-for="codigo"></div>
+  <label>Nombre*</label><input class="input" name="nombre" maxlength="100" required>
+  <div class="error" data-error-for="nombre"></div>
+  <label>Descripción</label><textarea class="input" name="descripcion" maxlength="500" rows="4"></textarea>
+  <label>Precio*</label><input class="input" name="precio" type="number" step="0.01" min="0" required>
+  <div class="error" data-error-for="precio"></div>
+  <label>Stock*</label><input class="input" name="stock" type="number" step="1" min="0" required>
+  <div class="error" data-error-for="stock"></div>
+  <label>Stock crítico</label><input class="input" name="stockCritico" type="number" step="1" min="0">
+  <label>Categoría*</label><select class="input" name="categoria" required>
+    <option value="">Seleccione…</option>
+    <option>Frutas</option><option>Verduras</option><option>Abarrotes</option><option>Lácteos</option><option>Bebidas</option><option>Panadería</option>
+  </select>
+  <label>Imagen (URL)</label><input class="input" name="imagen">
+  <button class="btn">Guardar</button>
+  <div id="admin-prod-msg" class="success"></div>
+</form>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div>
+        <img src="../assets/img/logo.svg" alt="logo" style="height:34px"/><br/>
+        <small>© 2025 TuDespensa — Tu supermercado cercano.</small>
+      </div>
+      <div><strong>Secciones</strong><br/>
+        <a href="../productos.html">Catálogo</a><br/>
+        <a href="../nosotros.html">Nosotros</a><br/>
+        <a href="../contacto.html">Ayuda</a>
+      </div>
+      <div><strong>Cuenta</strong><br/>
+        <a href="../login.html">Ingresar</a><br/>
+        <a href="../registro.html">Crear cuenta</a>
+      </div>
+      <div><strong>Legal</strong><br/>
+        <a href="../#">Términos</a><br/><a href="../#">Privacidad</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/products.js"></script>
+<script src="../assets/js/validations.js"></script>
+<script src="../assets/js/cart.js"></script>
+<script src="../assets/js/main.js"></script>
+
+</body>
+</html>
